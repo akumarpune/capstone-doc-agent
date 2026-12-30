@@ -1,0 +1,10 @@
+.env
+__pycache__/    
+data/chroma/
+.pytest_cache/.
+.venv/
+.env
+.streamlit/secrets.toml
+data/chroma/
+__pycache__/
+.pytest_cache/

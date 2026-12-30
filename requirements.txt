@@ -1,0 +1,23 @@
+# Interface and settings
+streamlit
+python-dotenv
+
+# Reading documents
+pypdf
+pandas
+openpyxl
+
+# Chunking, embeddings, vector database
+langchain-text-splitters
+sentence-transformers
+chromadb
+
+# Agents
+langgraph
+
+# LLM
+langchain-openai          # OpenAI or Azure OpenAI
+
+
+# Testing
+pytest
